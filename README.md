@@ -1,5 +1,7 @@
 # quick-nm
 
+> **This repository has moved.** quick-nm now lives in [Technet99m/rice](https://github.com/Technet99m/rice/tree/main/quick-nm), together with the rest of the desktop. This one is archived and gets no updates.
+
 A Quickshell-based nmcli GUI popup for managing Wi-Fi and wired network connections.
 
 ## Features
